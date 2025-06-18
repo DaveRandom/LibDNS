@@ -55,7 +55,7 @@ class RData implements \IteratorAggregate, \Countable
         if ($handler = $this->typeDef->getToStringFunction()) {
             $result = \call_user_func_array($handler, $this->fields);
         } else {
-            $result = \implode(',', $this->fields);
+            $result = \implode('', $this->fields);
         }
 
         return $result;
