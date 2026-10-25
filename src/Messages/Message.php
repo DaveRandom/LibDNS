@@ -255,7 +255,8 @@ class Message
      */
     public function getResponseCode(): int
     {
-        return $this->responseCode;
+        // SmartEmailing fork: keeps the pre-2.1.0 behaviour so amphp/dns reports NXDOMAIN as NoRecordException
+        return $this->opCode;
     }
 
     /**
